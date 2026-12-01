@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="542" viewBox="0 0 1270 542" role="img">
+<title>Подключение накопителей</title>
+<rect width="1270" height="542" fill="white"/>
+<polyline points="174,111 174,159.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="174,238.5 174,287" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="718,76 775,76" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="921,76 980,76" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1098,111 1098,159.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1098,238.5 1098,287" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="288,321 340.5,321" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="497.5,321 548,321" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="724,321 780,321" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="950,321 980,321" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="174,355 174,437.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="60.0,41.0 288.0,41.0 288.0,111.0 60.0,111.0 60.0,41.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="174" y="71.38" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Спецификация</text>
+<text x="174" y="95.14" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">материнской платы</text>
+<polyline points="518.0,41.0 718.0,41.0 718.0,111.0 518.0,111.0 518.0,41.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="618" y="83.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Комплектующее</text>
+<polyline points="980.0,41.0 1216.0,41.0 1216.0,111.0 980.0,111.0 980.0,41.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1098" y="71.38" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Спецификация</text>
+<text x="1098" y="95.14" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">накопителя</text>
+<polyline points="60.0,287.0 288.0,287.0 288.0,355.0 60.0,355.0 60.0,287.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="174" y="316.38" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Группа разъёмов</text>
+<text x="174" y="340.14" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">платы</text>
+<polyline points="548.0,287.0 724.0,287.0 724.0,355.0 548.0,355.0 548.0,287.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="636" y="328.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Тип разъёма</text>
+<polyline points="980.0,287.0 1216.0,287.0 1216.0,355.0 980.0,355.0 980.0,287.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1098" y="316.38" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Профиль подключения</text>
+<text x="1098" y="340.14" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">накопителя</text>
+<ellipse cx="174" cy="469" rx="110.0" ry="31.5" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="174" y="475.93" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="#161616">Количество разъёмов</text>
+<polyline points="94.0,199 174,159.5 254.0,199 174,238.5 94.0,199" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="174" y="205.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Имеет</text>
+<polyline points="775.0,76 848,41.5 921.0,76 848,110.5 775.0,76" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="848" y="82.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Имеет</text>
+<polyline points="1017.5,199 1098,159.5 1178.5,199 1098,238.5 1017.5,199" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1098" y="205.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Использует</text>
+<polyline points="340.5,321 419,279.5 497.5,321 419,362.5 340.5,321" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="419" y="316.80" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Относится</text>
+<text x="419" y="338.40" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">к типу</text>
+<polyline points="780.0,321 865,277.0 950.0,321 865,365.0 780.0,321" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="865" y="327.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Поддерживает</text>
+<text x="198" y="131.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="203" y="275.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="743" y="65.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="950" y="65.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..1</text>
+<text x="1128" y="132.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="1127" y="275.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..1</text>
+<text x="314" y="308.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="527" y="308.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="749" y="307.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="957" y="303.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+</svg>

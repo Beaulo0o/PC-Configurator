@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1550" height="923" viewBox="0 0 1550 923" role="img">
+<title>Пользователи, сборки и каталог</title>
+<rect width="1550" height="923" fill="white"/>
+<polyline points="150,93 150,119" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="150,195 150,231" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="245,265 313.5,265" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="456.5,265 536,265" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="720,265 761,265" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="893,265 934,265" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1152,265 1167,265" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1293,265 1321,265" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="150,299 150,379.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="150,448.5 150,522" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="245,285 292,285 292,346 410,346 410,379.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="410,448.5 410,522" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="573,299 573,355 526,355 526,403.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="526,466.5 526,541 510,541" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="628,299 628,379.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="628,448.5 628,522" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="725,556 755.5,556" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="906.5,556 942,556" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="985,590 985,639 820,639 820,692.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="820,761.5 820,821" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1043,590 1043,692.5" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1043,761.5 1043,821" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1105,590 1105,639 1220,639 1220,693" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1220,761 1220,789 1264,789 1264,821" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1432,590 1432,693" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="1432,761 1432,855 1413,855" fill="none" stroke="#252525" stroke-width="1.45"/>
+<polyline points="69.5,37.0 230.5,37.0 230.5,93.0 69.5,93.0 69.5,37.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="150" y="72.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Роль</text>
+<polyline points="55.0,231.0 245.0,231.0 245.0,299.0 55.0,299.0 55.0,231.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="150" y="272.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Пользователь</text>
+<polyline points="536.0,231.0 720.0,231.0 720.0,299.0 536.0,299.0 536.0,231.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="628" y="272.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Сборка</text>
+<polyline points="934.0,231.0 1152.0,231.0 1152.0,299.0 934.0,299.0 934.0,231.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1043" y="260.38" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Результат</text>
+<text x="1043" y="284.14" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">проверки</text>
+<polyline points="1321.0,231.0 1519.0,231.0 1519.0,299.0 1321.0,299.0 1321.0,231.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1420" y="260.38" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Сообщение</text>
+<text x="1420" y="284.14" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">проверки</text>
+<polyline points="57.0,522.0 243.0,522.0 243.0,590.0 57.0,590.0 57.0,522.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="150" y="563.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Сеанс</text>
+<polyline points="310.0,522.0 510.0,522.0 510.0,590.0 310.0,590.0 310.0,522.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="410" y="563.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Комментарий</text>
+<polyline points="531.0,522.0 725.0,522.0 725.0,590.0 531.0,590.0 531.0,522.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="628" y="563.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Позиция сборки</text>
+<polyline points="942.0,522.0 1144.0,522.0 1144.0,590.0 942.0,590.0 942.0,522.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1043" y="563.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Комплектующее</text>
+<polyline points="1338.0,522.0 1526.0,522.0 1526.0,590.0 1338.0,590.0 1338.0,522.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1432" y="563.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Источник цен</text>
+<polyline points="728.0,821.0 912.0,821.0 912.0,889.0 728.0,889.0 728.0,821.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="820" y="862.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Категория</text>
+<polyline points="943.0,821.0 1143.0,821.0 1143.0,889.0 943.0,889.0 943.0,821.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1043" y="862.26" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Производитель</text>
+<polyline points="1207.0,821.0 1413.0,821.0 1413.0,889.0 1207.0,889.0 1207.0,821.0" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1310" y="850.38" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">Ценовое</text>
+<text x="1310" y="874.14" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="22" fill="#161616">предложение</text>
+<polyline points="47.5,157 150,119.0 252.5,157 150,195.0 47.5,157" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="150" y="152.80" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Определяет</text>
+<text x="150" y="174.40" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">права</text>
+<polyline points="313.5,265 385,230.5 456.5,265 385,299.5 313.5,265" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="385" y="271.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Владеет</text>
+<polyline points="761.0,265 827,231.5 893.0,265 827,298.5 761.0,265" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="827" y="271.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Имеет</text>
+<polyline points="1167.0,265 1230,230.5 1293.0,265 1230,299.5 1167.0,265" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1230" y="271.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Содержит</text>
+<polyline points="76.0,414 150,379.5 224.0,414 150,448.5 76.0,414" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="150" y="420.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Открывает</text>
+<polyline points="347.0,414 410,379.5 473.0,414 410,448.5 347.0,414" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="410" y="420.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Пишет</text>
+<polyline points="467.0,435 526,403.5 585.0,435 526,466.5 467.0,435" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="526" y="441.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Содержит</text>
+<polyline points="562.0,414 628,379.5 694.0,414 628,448.5 562.0,414" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="628" y="420.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Содержит</text>
+<polyline points="755.5,556 831,523.0 906.5,556 831,589.0 755.5,556" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="831" y="562.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Выбрано в</text>
+<polyline points="746.5,727 820,692.5 893.5,727 820,761.5 746.5,727" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="820" y="733.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Группирует</text>
+<polyline points="973.5,727 1043,692.5 1112.5,727 1043,761.5 973.5,727" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1043" y="733.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Выпускает</text>
+<polyline points="1152.0,727 1220,693.0 1288.0,727 1220,761.0 1152.0,727" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1220" y="733.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Имеет</text>
+<polyline points="1356.5,727 1432,693.0 1507.5,727 1432,761.0 1356.5,727" fill="white" stroke="#252525" stroke-width="1.45"/>
+<text x="1432" y="733.60" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="20" fill="#161616">Публикует</text>
+<text x="172" y="110.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="183" y="223.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="269" y="254.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="505" y="254.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="737" y="254.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="912" y="254.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..1</text>
+<text x="1159" y="253.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="1304" y="253.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="170" y="325.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="178" y="511.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="267" y="305.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="440" y="510.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="591" y="323.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="549" y="504.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="651" y="325.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="658" y="510.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1..N</text>
+<text x="744" y="545.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="925" y="545.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="958" y="616.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="842" y="808.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="1072" y="616.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="1065" y="808.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="1124" y="616.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="1235" y="810.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+<text x="1455" y="615.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">1</text>
+<text x="1454" y="841.94" text-anchor="middle" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="#161616">0..N</text>
+</svg>
